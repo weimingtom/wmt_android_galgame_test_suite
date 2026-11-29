@@ -555,3 +555,7 @@ Written by tokTc
 ## kirikiroid2_131_paopaoche.ipa  
 * other newer versions: https://github.com/zeas2/Kirikiroid2/releases
 * 1.3.1: https://github.com/zeas2/Kirikiroid2/releases/download/1.3.1/Kirikiroid2_1.3.1.ipa
+
+## (not tested) xsystem4-1.0.8.apk  
+* https://github.com/kichikuou/xsystem4-android/releases
+* https://github.com/kichikuou/xsystem4-android/releases/download/v1.0.8/xsystem4-1.0.8.apk
