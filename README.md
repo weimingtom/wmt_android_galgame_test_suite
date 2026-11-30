@@ -35,6 +35,10 @@ https://github.com/nefarius/ViGEmBus/releases
 * https://github.com/butter255/emu/releases/download/0.0.2/ONScripter-Jh_0.7.6.x86.apk
 * https://github.com/butter255/emu/releases/download/ONScripter-V2-i/ONScripter-v2.1.0-130406.ipa
 
+## (not tested) ONScripter-jp.apk, actually ONScripter-Jh
+* https://github.com/CharlotteFallices/ONScripter/releases/download/0.1.0/ONScripter-jp.apk
+* com.jh.onscripter, version 20150208
+
 ## ONScripter-Yuri
 * https://github.com/YuriSizuku/OnscripterYuri/releases/download/v0.7.4/onsyuri_v0.7.4_android.apk
 * https://github.com/YuriSizuku/OnscripterYuri/releases
