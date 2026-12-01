@@ -563,3 +563,9 @@ Written by tokTc
 ## (not tested) xsystem4-1.0.8.apk  
 * https://github.com/kichikuou/xsystem4-android/releases
 * https://github.com/kichikuou/xsystem4-android/releases/download/v1.0.8/xsystem4-1.0.8.apk
+
+## (not tested) Hitode：在 Mac、iPhone 和安卓上运行 Windows 版视觉小说
+* https://www.bilibili.com/video/BV1JWxH64Ec9/
+* 可能是基于wine
+* https://github.com/hitode-project/hitode
+* https://github.com/hitode-project/hitode/releases/tag/v0.3.0
