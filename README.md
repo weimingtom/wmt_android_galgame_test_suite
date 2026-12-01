@@ -491,6 +491,7 @@ VX, VA, and MV.
 无法获取hap安装文件（因为我不知道怎么root）
 测试过matepadmini可以下载
 ```
+* 旧柚Pro_2.0.2.hap, from https://www.sydxky.cn, hap文件本体内的数据和动态库好像是基于wine的，但非内置的galgame引擎（需要在app内点击按钮下载）可能不是基于wine的
 
 ## Xclannad.apk (for Chinese patch ??? not sure)  
 * https://github.com/guyanime84/xclannad/blob/main/Xclannad.apk  
