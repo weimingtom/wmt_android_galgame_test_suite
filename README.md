@@ -571,3 +571,5 @@ Written by tokTc
 * 可能是基于wine
 * https://github.com/hitode-project/hitode
 * https://github.com/hitode-project/hitode/releases/tag/v0.3.0
+
+## (not tested) https://github.com/skywolf2018/Kirikiroid5/releases/download/v1.0/app-release.apk
