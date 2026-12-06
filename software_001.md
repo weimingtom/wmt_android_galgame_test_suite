@@ -60,9 +60,19 @@
 ## Snes9x EX+
 
 ## DosBox Turbo
+* com.fishstix.dosbox‌
+* (dead) https://play.google.com/store/apps/details?id=com.fishstix.dosboxfree
+* (???) https://sourceforge.net/app/dosbox-turbo
 
 ## RetroArch
+* https://www.retroarch.com/platforms.html
+* https://f-droid.org/en/packages/com.retroarch/
+* (outdated) https://play.google.com/store/apps/details?id=com.retroarch
+* (outdated) https://play.google.com/store/apps/details?id=com.retroarch.aarch64
 
 ## 快图浏览
+* https://play.google.com/store/apps/details?id=gallery.photos.video.quickpic.fastopenphotosvideos&hl=zh
 
 ## ComittoNxA
+* https://github.com/ComittoNxA/ComittoNxA
+* https://github.com/ComittoNxA/ComittoNxA/releases/download/1.65A20/ComittoNxA_1.65A20.apk
