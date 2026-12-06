@@ -87,3 +87,23 @@
 ## ComittoNxA
 * https://github.com/ComittoNxA/ComittoNxA
 * https://github.com/ComittoNxA/ComittoNxA/releases/download/1.65A20/ComittoNxA_1.65A20.apk
+
+## Pegasus G
+* (?) https://pegasus-frontend.org
+* (?) https://github.com/mmatyas/pegasus-frontend/releases/
+
+## Shizuku
+* https://github.com/rikkaapps/shizuku
+* https://play.google.com/store/apps/details?id=moe.shizuku.privileged.api
+
+## Flycast
+* https://github.com/flyinghead/flycast/releases
+* https://play.google.com/store/apps/details?id=com.flycast.emulator
+
+## AzaharPlus
+* https://github.com/AzaharPlus/AzaharPlus
+* https://github.com/AzaharPlus/AzaharPlus/releases
+
+## Vita3K
+* https://vita3k.org
+* https://vita3k.org/download
