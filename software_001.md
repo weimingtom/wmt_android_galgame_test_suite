@@ -12,10 +12,16 @@
 * https://play.google.com/store/apps/details?id=com.alphainventor.filemanager
 
 ## AetherSX2
+* https://aetherrsx2.com
+* https://play.google.com/store/apps/details?id=com.aethersx2.emulab&hl=en_NZ
 
 ## Dolphin Emulator
+* https://dolphin-emu.org
+* https://dolphin-emu.org/download/
 
 ## Citra
+* https://citra-emulator.com
+* https://play.google.com/store/apps/details?id=com.theemulator.citra
 
 ## PPSSSPP
 * https://www.ppsspp.org/download/
@@ -28,6 +34,7 @@
 * https://play.google.com/store/apps/details?id=io.recompiled.redream&hl=en
 
 ## M64Plus FZ Pro
+* https://play.google.com/store/apps/details?id=org.mupen64plusae.v3.fzurita.pro
 
 ## DraStic
 * https://drasticds.com
@@ -35,18 +42,23 @@
 * https://play.google.com/store/apps/details?id=com.drasticds.emulator
 
 ## Yaba Sanshiro 2 Pro
+* https://play.google.com/store/apps/details?id=org.devmiyax.yabasanshioro2.pro&hl=zh
+* (TODO???)
 
 ## Openbor
 * https://github.com/DCurrent/openbor/releases/tag/v7533
 * https://github.com/DCurrent/openbor/releases/download/v7533/OpenBOR-Android.v4.0.Build.7533.apk
 
-## FBN街机
+## FBN街机 1.75
+* com.joyemu.fbaapp
+* FBA4droid
+* ??? (TODO)
 
 ## DuckStation
 * https://duckstation.org
 * https://play.google.com/store/apps/details?id=com.github.stenzek.duckstation&hl=en_AU&gl=US
 
-## GBA.emu, GBC.emu, MD.emu, NEO.emu, NGP.emu, NES.emu, MSX.emu, PCE.emu
+## GBA.emu, GBC.emu, MD.emu, NEO.emu, NGP.emu, NES.emu, MSX.emu, PCE.emu, Snes9x EX+
 * https://www.explusalpha.com
 * https://play.google.com/store/apps/details?id=com.explusalpha.GbaEmu
 * https://play.google.com/store/apps/details?id=com.explusalpha.GbcEmu
@@ -56,8 +68,7 @@
 * https://play.google.com/store/apps/details?id=com.explusalpha.NesEmu
 * https://play.google.com/store/apps/details?id=com.explusalpha.MsxEmu
 * https://play.google.com/store/apps/details?id=com.PceEmu
-
-## Snes9x EX+
+* https://play.google.com/store/apps/details?id=com.explusalpha.Snes9xPlus
 
 ## DosBox Turbo
 * com.fishstix.dosbox‌
