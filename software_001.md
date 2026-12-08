@@ -119,4 +119,12 @@ gcc
 pkg install mesa-demos  
 (need x11-repo)    
 pkg files mesa-demos    
-   
+```
+pkg install x11-repo
+pkg install termux-x11-nightly
+pkg install xfce4
+(install https://github.com/termux/termux-x11/releases/download/nightly/termux-x11-default-release.apk)  
+termux-x11 :1 -xstartup "xfce4-session"
+termux-x11 :1 -legacy-drawing -xstartup "xfce4-session"
+termux-x11 :1 -force-bgra -xstartup "xfce4-session"
+```   
