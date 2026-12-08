@@ -110,6 +110,7 @@
 
 ## Termux
 * https://github.com/termux/termux-app/releases/tag/v0.118.3
+* https://github.com/termux/termux-x11/releases/tag/nightly  
 * pkg install lua51  
 lua  
 * pkg install clang   
