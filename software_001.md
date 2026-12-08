@@ -107,3 +107,15 @@
 ## Vita3K
 * https://vita3k.org
 * https://vita3k.org/download
+
+## Termux
+* https://github.com/termux/termux-app/releases/tag/v0.118.3
+* pkg install lua51  
+lua  
+* pkg install clang   
+gcc  
+* pkg install x11-repo    
+pkg install mesa-demos  
+(need x11-repo)    
+pkg files mesa-demos    
+   
