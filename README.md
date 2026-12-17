@@ -573,3 +573,6 @@ Written by tokTc
 * https://github.com/hitode-project/hitode/releases/tag/v0.3.0
 
 ## (not tested) https://github.com/skywolf2018/Kirikiroid5/releases/download/v1.0/app-release.apk
+
+## (not tested) https://github.com/ripdog/th2xr-portable/releases/download/v1.1.3/th2xr-portable-v1.1.3-android-arm64.apk
+
