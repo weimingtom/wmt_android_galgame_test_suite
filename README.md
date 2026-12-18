@@ -203,6 +203,8 @@ https://tyranor2.github.io/TyranorRelease/
 * (Tested version) Tyranor-Next_beta-0.7.apk  
 * https://www.touchgal.ink/redirect?url=https%3A%2F%2Fgithub.com%2FWeiss-UltimateSavior%2FTyranor-Next%2Freleases%2Fdownload%2Fbeta-0.7%2Fapp-release.apk  
 * https://github.com/Weiss-UltimateSavior/Tyranor-Next/releases/tag/beta-0.7  
+* (tested) Tyranor_Next_1.84_app-release.apk, 测试过krkr和ons都可以用, 但artemis运行morning只能用官方内核, 用自研内核会黑屏   
+* https://github.com/Weiss-UltimateSavior/RinneMobile/releases/tag/test
 
 ## Artroid+
 * https://myskrpatch.tistory.com/82
