@@ -580,3 +580,5 @@ Written by tokTc
 
 ## (not tested) https://github.com/ripdog/th2xr-portable/releases/download/v1.1.3/th2xr-portable-v1.1.3-android-arm64.apk
 
+## (not tested) https://github.com/Cytlan/openbgi/releases/download/v1.1a-pre-2/openbgi.apk
+
