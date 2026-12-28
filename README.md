@@ -212,6 +212,13 @@ https://github.com/Weiss-UltimateSavior/Tyranor-Next/releases/tag/beta-0.7
 https://github.com/SIRENA-Core/Tyranor-Next/releases/download/beta-1.84/app-release.apk    
 模块(插件)apk下载安装:   
 https://github.com/Weiss-UltimateSavior/RinneMobile/releases/tag/test     
+weibo record:  
+```
+Tyranor-Next我感觉我有点高估了这个app，因为它所谓的支持catsystem2其实是启动类似winlator或者wine，
+那你怎么不把所有引擎都加上winlator的启动选项？至于artemis engine，好像也是只有官方引擎才能启动，
+自研引擎我感觉可能会用不了，那就和Tyranor差不多了，感觉塞那么多引擎就是工作量有点吓人，
+除非以后AI把这些工作量全包了——虽然Tyranor-Next不是唯一一个巨多引擎的启动器，我还要慢慢仔细一个个去端详
+```
 
 ## Artroid+
 * https://myskrpatch.tistory.com/82
