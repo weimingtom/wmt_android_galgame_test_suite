@@ -154,10 +154,15 @@ Scripts.execStorage("system_polyfill/PolyfillInitialize.tjs");
 * See also https://krkr2next.com  
 * https://github.com/weimingtom/wmt_android_galgame_test_suite/releases/download/v1.0/AetherKiri-0.2.0-beta.1.apk  
 
-## krkrsdl3
-* https://www.bilibili.com/video/BV1u3mpBcE94/
+## krkrsdl3, 后更名为NimbusVN
+* (网盘下载在b站) https://www.bilibili.com/video/BV1u3mpBcE94/
 * krkrsdl3_V0.0.6_beta6.exe
 * org.tvp.krkrsdl3_v0.0.6_beta6.apk
+* =====
+* (网盘下载在b站) https://www.bilibili.com/video/BV1u3mpBcE94/
+* https://github.com/luxiaoling-mc/NimbusVN
+* NimbusVN_v0.1.0_beta6.apk
+* NimbusVN_v0.1.0_beta5.apk
 
 ## PocketKrKr
 * https://github.com/FiresonZ/PocketKrKr/releases/tag/android-v0.0.2
