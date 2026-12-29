@@ -594,3 +594,4 @@ Written by tokTc
 
 ## (not tested) https://github.com/Cytlan/openbgi/releases/download/v1.1a-pre-2/openbgi.apk
 
+## (not tested) https://github.com/xmoezzz/rfvp/releases/download/pre-release/app-release.apk
