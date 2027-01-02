@@ -597,3 +597,11 @@ Written by tokTc
 ## (not tested) https://github.com/xmoezzz/rfvp/releases/download/pre-release/app-release.apk
 
 ## (not tested) https://github.com/PaperBoat258/jfvp/releases/download/v0.2.0/jfvp-android-v0.2.0.apk
+
+## GalAether (测试过kr2和ons可用） 
+* 其实更像是聚合新闻查资料app, 游戏库管理器, 模拟器只是附赠
+* https://github.com/NZNMC/GalAether
+* https://github.com/NZNMC/GalAether/releases/download/v2.0/GalAether-2.0.apk
+* b站有介绍视频
+* https://www.bilibili.com/video/BV1eSkUzHE3Y/
+* https://www.bilibili.com/video/BV1aYmZzXEJd/
