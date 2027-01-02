@@ -613,3 +613,6 @@ Written by tokTc
 * 我觉得只能用来找游戏
 * 支持ons, kr2, tyr, apk
 * 看源代码, 可能是基于tyranor-next
+
+## (not tested) https://github.com/TomorrowX6/AliceHub
+* https://www.bilibili.com/video/BV1SVysz1EPP/
