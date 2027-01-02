@@ -605,3 +605,10 @@ Written by tokTc
 * b站有介绍视频
 * https://www.bilibili.com/video/BV1eSkUzHE3Y/
 * https://www.bilibili.com/video/BV1aYmZzXEJd/
+
+## (not tested and not recommended) https://github.com/KaruMono/TeameNao/releases/download/releases-2020/SharottoPlayer-2.0.20-arm64.apk
+* 茶杯屋
+* 需要下载才能加载到游戏列表, 需要登录才能下载游戏, 所以不推荐
+* 我觉得只能用来找游戏
+* 支持ons, kr2, tyr, apk
+* 看源代码, 可能是基于tyranor-next
