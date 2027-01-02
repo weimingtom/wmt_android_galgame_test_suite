@@ -176,7 +176,8 @@ Scripts.execStorage("system_polyfill/PolyfillInitialize.tjs");
 * https://www.bilibili.com/video/BV19CYt6pEwA/  
 * https://github.com/howtomakeaname/NextScene/releases/tag/v1.0.0
 * Put games into Internal_Stotrage\Download\com.nextscene.app\games\data\data.xp3, and choose folder: Internal_Stotrage\Download\com.nextscene.app  
-* nextscene-v1.0.0-android-arm64-signed.apk  
+* nextscene-v1.0.0-android-arm64-signed.apk
+* 好像已经搬到Tyranor-Next的组织中, https://github.com/SIRENA-Core/NextScene   
 
 ## Tyranor 
 * ??? I don't know where
